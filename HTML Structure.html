@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Student Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <button onclick="toggleDarkMode()">
+        Dark Mode
+    </button>
+
+    <h1>Student Management System</h1>
+
+
+
+    <input
+        type="text"
+        id="name"
+        placeholder="Enter Name">
+
+    <br><br>
+
+
+
+    <input
+        type="number"
+        id="roll"
+        placeholder="Enter Roll Number">
+
+    <br><br>
+
+
+
+    <input
+        type="number"
+        id="marks"
+        placeholder="Enter Marks">
+
+    <br><br>
+
+
+
+    <button id="addBtn">
+        Add Student
+    </button>
+
+    <br><br><br>
+
+
+
+    <input
+        type="number"
+        id="searchRoll"
+        placeholder="Enter Roll Number to Search">
+
+
+
+    <button onclick="searchStudent()">
+        Search
+    </button>
+
+    <br><br>
+
+
+
+    <table border="1">
+
+        <tr>
+
+            <th>Name</th>
+
+            <th>Roll</th>
+
+            <th>Marks</th>
+
+            <th>Grade</th>
+
+            <th>Attendance</th>
+
+            <th>Action</th>
+
+        </tr>
+
+
+
+        <tbody id="studentList">
+
+        </tbody>
+
+    </table>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
